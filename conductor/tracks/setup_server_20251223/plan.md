@@ -3,7 +3,7 @@
 ## Phase 1: Project Initialization & Base Server
 - [x] Task: Initialize `uv` environment and install `fastmcp` [bb875f0]
 - [x] Task: Create a basic FastMCP server with a 'ping' tool [a8cc75b]
-- [ ] Task: Conductor - User Manual Verification 'Phase 1: Project Initialization & Base Server' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 1: Project Initialization & Base Server' (Protocol in workflow.md) [checkpoint: 0680dae]
 
 ## Phase 2: LaTeX Compilation Engine
 - [ ] Task: Implement a Python utility to execute `pdflatex` on a string of LaTeX code
