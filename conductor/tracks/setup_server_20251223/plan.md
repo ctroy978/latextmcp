@@ -6,8 +6,8 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Project Initialization & Base Server' (Protocol in workflow.md) [checkpoint: 0680dae]
 
 ## Phase 2: LaTeX Compilation Engine
-- [ ] Task: Implement a Python utility to execute `pdflatex` on a string of LaTeX code
-- [ ] Task: Implement error parsing for LaTeX logs
+- [x] Task: Implement a Python utility to execute `pdflatex` on a string of LaTeX code [6174dc3]
+- [x] Task: Implement error parsing for LaTeX logs [6174dc3]
 - [ ] Task: Implement the `compile_latex` MCP tool
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: LaTeX Compilation Engine' (Protocol in workflow.md)
 
