@@ -2,7 +2,7 @@
 
 ## Phase 1: Project Initialization & Base Server
 - [x] Task: Initialize `uv` environment and install `fastmcp` [bb875f0]
-- [ ] Task: Create a basic FastMCP server with a 'ping' tool
+- [x] Task: Create a basic FastMCP server with a 'ping' tool [a8cc75b]
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Project Initialization & Base Server' (Protocol in workflow.md)
 
 ## Phase 2: LaTeX Compilation Engine
