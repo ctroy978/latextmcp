@@ -1,7 +1,7 @@
 # Plan: Setup FastMCP Server & LaTeX Loop
 
 ## Phase 1: Project Initialization & Base Server
-- [ ] Task: Initialize `uv` environment and install `fastmcp`
+- [x] Task: Initialize `uv` environment and install `fastmcp` [bb875f0]
 - [ ] Task: Create a basic FastMCP server with a 'ping' tool
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Project Initialization & Base Server' (Protocol in workflow.md)
 
