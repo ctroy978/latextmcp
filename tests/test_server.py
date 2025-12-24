@@ -58,3 +58,25 @@ async def test_list_templates_tool(mcp):
         result = await client.call_tool("list_templates", {})
         assert "academic" in result.data
         assert "modern" in result.data
+
+@pytest.mark.asyncio
+async def test_generate_handout_tool(mcp):
+    with patch("main.compile_latex_source") as mock_compile:
+        mock_pdf_path = Path("/tmp/handout.pdf")
+        mock_compile.return_value = (mock_pdf_path, "Log output")
+        
+        async with Client(mcp) as client:
+            result = await client.call_tool("generate_handout", {
+                "template_name": "academic",
+                "title": "My Handout",
+                "content": "This is the content.",
+                "author": "Teacher"
+            })
+            
+            assert "Successfully compiled PDF" in result.data
+            assert str(mock_pdf_path) in result.data
+            
+            # Verify compilation called with replaced placeholders
+            compiled_latex = mock_compile.call_args[0][0]
+            assert "\\title{My Handout}" in compiled_latex
+            assert "This is the content." in compiled_latex

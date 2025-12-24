@@ -20,6 +20,9 @@ def compile_latex(latex_code: str) -> str:
     Returns:
         A string indicating success (with path) or failure (with error log).
     """
+    return _handle_compilation(latex_code)
+
+def _handle_compilation(latex_code: str) -> str:
     output_dir = Path("./_output")
     
     try:
@@ -45,6 +48,33 @@ def list_templates() -> list[str]:
         return []
     
     return [f.stem for f in template_dir.glob("*.tex")]
+
+@mcp.tool()
+def generate_handout(template_name: str, title: str, content: str, author: str = "") -> str:
+    """
+    Generates a handout from a template and content.
+
+    Args:
+        template_name: The name of the template to use (e.g., 'academic').
+        title: The title of the handout.
+        content: The main content of the handout.
+        author: The author of the handout (optional).
+
+    Returns:
+        A string indicating success or failure.
+    """
+    template_path = Path("./templates") / f"{template_name}.tex"
+    if not template_path.exists():
+        return f"Error: Template '{template_name}' not found."
+    
+    template_text = template_path.read_text(encoding="utf-8")
+    
+    # Simple placeholder replacement
+    latex_code = template_text.replace("{{title}}", title)
+    latex_code = latex_code.replace("{{author}}", author)
+    latex_code = latex_code.replace("{{content}}", content)
+    
+    return _handle_compilation(latex_code)
 
 if __name__ == "__main__":
     mcp.run()
