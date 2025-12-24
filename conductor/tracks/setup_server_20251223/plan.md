@@ -1,0 +1,18 @@
+# Plan: Setup FastMCP Server & LaTeX Loop
+
+## Phase 1: Project Initialization & Base Server
+- [ ] Task: Initialize `uv` environment and install `fastmcp`
+- [ ] Task: Create a basic FastMCP server with a 'ping' tool
+- [ ] Task: Conductor - User Manual Verification 'Phase 1: Project Initialization & Base Server' (Protocol in workflow.md)
+
+## Phase 2: LaTeX Compilation Engine
+- [ ] Task: Implement a Python utility to execute `pdflatex` on a string of LaTeX code
+- [ ] Task: Implement error parsing for LaTeX logs
+- [ ] Task: Implement the `compile_latex` MCP tool
+- [ ] Task: Conductor - User Manual Verification 'Phase 2: LaTeX Compilation Engine' (Protocol in workflow.md)
+
+## Phase 3: Template Management
+- [ ] Task: Create a `templates/` directory with basic academic and visual templates
+- [ ] Task: Implement a tool to list available templates
+- [ ] Task: Implement a tool to generate a document from a template and text
+- [ ] Task: Conductor - User Manual Verification 'Phase 3: Template Management' (Protocol in workflow.md)
