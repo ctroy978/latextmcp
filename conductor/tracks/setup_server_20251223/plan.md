@@ -15,4 +15,4 @@
 - [x] Task: Create a `templates/` directory with basic academic and visual templates [e5cb738]
 - [x] Task: Implement a tool to list available templates [8e12908]
 - [x] Task: Implement a tool to generate a document from a template and text [880d62b]
-- [ ] Task: Conductor - User Manual Verification 'Phase 3: Template Management' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 3: Template Management' (Protocol in workflow.md) [checkpoint: 5bc7a1b]
