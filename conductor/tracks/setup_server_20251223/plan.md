@@ -12,7 +12,7 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 2: LaTeX Compilation Engine' (Protocol in workflow.md) [checkpoint: 47fa16b]
 
 ## Phase 3: Template Management
-- [ ] Task: Create a `templates/` directory with basic academic and visual templates
+- [x] Task: Create a `templates/` directory with basic academic and visual templates [e5cb738]
 - [ ] Task: Implement a tool to list available templates
 - [ ] Task: Implement a tool to generate a document from a template and text
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: Template Management' (Protocol in workflow.md)
