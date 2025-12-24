@@ -13,6 +13,6 @@
 
 ## Phase 3: Template Management
 - [x] Task: Create a `templates/` directory with basic academic and visual templates [e5cb738]
-- [ ] Task: Implement a tool to list available templates
+- [x] Task: Implement a tool to list available templates [8e12908]
 - [ ] Task: Implement a tool to generate a document from a template and text
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: Template Management' (Protocol in workflow.md)
