@@ -32,5 +32,19 @@ def compile_latex(latex_code: str) -> str:
     except Exception as e:
         return f"An unexpected error occurred: {str(e)}"
 
+@mcp.tool()
+def list_templates() -> list[str]:
+    """
+    Lists available LaTeX templates.
+
+    Returns:
+        A list of template names.
+    """
+    template_dir = Path("./templates")
+    if not template_dir.exists():
+        return []
+    
+    return [f.stem for f in template_dir.glob("*.tex")]
+
 if __name__ == "__main__":
     mcp.run()

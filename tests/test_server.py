@@ -51,3 +51,10 @@ async def test_compile_latex_tool_failure(mcp):
             
             assert "Compilation failed" in result.data
             assert "Undefined control sequence" in result.data
+
+@pytest.mark.asyncio
+async def test_list_templates_tool(mcp):
+    async with Client(mcp) as client:
+        result = await client.call_tool("list_templates", {})
+        assert "academic" in result.data
+        assert "modern" in result.data
