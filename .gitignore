@@ -8,3 +8,12 @@ wheels/
 
 # Virtual environments
 .venv
+.python-version
+uv.lock
+
+# LatexMCP specific
+artifacts/
+_test_assets/
+*.log
+*.aux
+*.pdf
